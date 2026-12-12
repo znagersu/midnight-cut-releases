@@ -4,9 +4,9 @@ Official standalone Windows builds of **Midnight Cut**, an endless first-person 
 
 ## Download
 - **Latest Release Page:** https://github.com/znagersu/midnight-cut-releases/releases/latest
-- **Direct Download (`v0.1.0`):** https://github.com/znagersu/midnight-cut-releases/releases/download/v0.1.0/MidnightCut.exe
+- **Direct Download (`v0.1.1`):** https://github.com/znagersu/midnight-cut-releases/releases/download/v0.1.1/MidnightCut.exe
 
-> **Note:** `MidnightCut.exe` is a single standalone executable (embedded `.pck`, no installation needed). If Windows SmartScreen prompts on first launch, click **More info → Run anyway**. Requires Windows 10/11 (64-bit) and a Vulkan-capable GPU.
+> **Note:** `MidnightCut.exe` is a single standalone executable (embedded `.pck`, no installation needed) with built-in automatic updates starting in `v0.1.1`. If Windows SmartScreen prompts on first launch, click **More info → Run anyway**. Requires Windows 10/11 (64-bit) and a Vulkan-capable GPU.
 
 ## Controls
 
