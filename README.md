@@ -1,20 +1,22 @@
 # Midnight Cut — Public Releases
 
-Official standalone Windows builds of **Midnight Cut**, an endless first-person cockpit highway traffic-weaving game.
+Midnight Cut is a single-player highway racing game played from the cockpit.
 
 ## Download
-- **Latest Release Page:** https://github.com/znagersu/midnight-cut-releases/releases/latest
-- **Direct Download (`v0.1.4`):** https://github.com/znagersu/midnight-cut-releases/releases/download/v0.1.4/MidnightCut.exe
 
-> **Note:** `MidnightCut.exe` is a single standalone executable (embedded `.pck`, no installation needed) with built-in automatic updates starting in `v0.1.1`. If Windows SmartScreen prompts on first launch, click **More info → Run anyway**. Requires Windows 10/11 (64-bit) and a Vulkan-capable GPU.
+[Download MidnightCut.exe for Windows (v0.1.5)](https://github.com/znagersu/midnight-cut-releases/releases/download/v0.1.5/MidnightCut.exe) · [Latest release notes](https://github.com/znagersu/midnight-cut-releases/releases/latest)
 
-## New in v0.1.4
+The standalone executable includes all game files and checks for updates at startup. No installation is required. You need Windows 10 or 11 (64-bit) and a Vulkan-capable GPU.
 
-Start in the new main menu and choose Midnight City. While driving, open Settings to adjust audio, field of view, display mode or graphics quality. Choose Main Menu to pause your drive and Resume to pick up where you left off.
+SHA-256 `7400e2635f08c2c2401d546a7d34cedc72deae8404408d1c32a5029b32adec65`
 
-Steering assist is lighter, counter-steering is quicker, and grip returns more smoothly after drifting. Brighter barriers and amber reflectors mark the road edges. Wind and cockpit lean are more noticeable at speed. Grip and steering sensitivity now use fixed defaults.
+## New in v0.1.5
 
-This release is single-player. Multiplayer is coming later.
+Choose Midnight City or Christmas Highway in Map Select. Every press of **Play** generates a new road. To continue on the same road, choose **Resume** in the pause menu.
+
+- Midnight City has long sweeping bends, illuminated towers, cable bridges and a waterfront observation wheel.
+- Christmas Highway has steeper climbs, tighter bends, snowy villages, lanterns and gondola crossings. Traffic moves more slowly here.
+- Both maps feature refreshed traffic models, brighter night skies and more widely spaced overhead signs.
 
 ## Controls
 
