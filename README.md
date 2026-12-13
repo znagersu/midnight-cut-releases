@@ -1,16 +1,29 @@
 # Midnight Cut — Public Releases
 
-Midnight Cut is a single-player highway racing game played from the cockpit.
+Midnight Cut is a cockpit highway racing game with solo and multiplayer driving.
 
 ## Download
 
-[Download MidnightCut.exe for Windows (v0.1.5)](https://github.com/znagersu/midnight-cut-releases/releases/download/v0.1.5/MidnightCut.exe) · [Latest release notes](https://github.com/znagersu/midnight-cut-releases/releases/latest)
+[Download MidnightCut.exe for Windows (v0.1.6)](https://github.com/znagersu/midnight-cut-releases/releases/download/v0.1.6/MidnightCut.exe) · [Latest release notes](https://github.com/znagersu/midnight-cut-releases/releases/latest)
 
 The standalone executable includes all game files and checks for updates at startup. No installation is required. You need Windows 10 or 11 (64-bit) and a Vulkan-capable GPU.
 
-SHA-256 `7400e2635f08c2c2401d546a7d34cedc72deae8404408d1c32a5029b32adec65`
+SHA-256 `9b6e55d2ae6c16776a890c044aaab8c3e0833b945ce39bbf3b184ebb2b2006b2`
 
-## New in v0.1.5
+## Cruise multiplayer
+
+Drive together through shared traffic in Midnight City or on Christmas Highway. Cruise supports up to eight drivers, optional catch-up assistance, a team combo and an individual leaderboard. Solo driving remains available.
+
+### Play with a friend
+
+1. Both players download and run **MidnightCut.exe** for Windows. Use the same version.
+2. On the same LAN or a shared private VPN, open **Multiplayer** and enter different driver names.
+3. The host chooses a map and selects **Host Game**. The guest enters the host's LAN or VPN IP address without a port, selects **Join Game**, then **Ready**.
+4. The host selects **Start Cruise**. Use **R** to select a friend, **G** to regroup behind them and **L** to toggle the leaderboard.
+
+Use a trusted network. The game has no password or built-in relay. Direct internet hosting requires reachable UDP port 7777 and may require port forwarding. Multiplayer was tested with three local instances. Internet play is unverified.
+
+## Maps
 
 Choose Midnight City or Christmas Highway in Map Select. Every press of **Play** generates a new road. To continue on the same road, choose **Resume** in the pause menu.
 
