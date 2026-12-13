@@ -4,11 +4,11 @@ Midnight Cut is a cockpit highway racing game with solo and multiplayer driving.
 
 ## Download
 
-[Download MidnightCut.exe for Windows (v0.1.6)](https://github.com/znagersu/midnight-cut-releases/releases/download/v0.1.6/MidnightCut.exe) · [Latest release notes](https://github.com/znagersu/midnight-cut-releases/releases/latest)
+[Download MidnightCut.exe for Windows (v0.1.7)](https://github.com/znagersu/midnight-cut-releases/releases/download/v0.1.7/MidnightCut.exe) · [Latest release notes](https://github.com/znagersu/midnight-cut-releases/releases/latest)
 
 The standalone executable includes all game files and checks for updates at startup. No installation is required. You need Windows 10 or 11 (64-bit) and a Vulkan-capable GPU.
 
-SHA-256 `9b6e55d2ae6c16776a890c044aaab8c3e0833b945ce39bbf3b184ebb2b2006b2`
+SHA-256 `4aaa5599fb1bfcee5c43dcbeb97449c16078cc0931eefc15250c4916d0b91ecf`
 
 ## Cruise multiplayer
 
@@ -40,7 +40,10 @@ Choose Midnight City or Christmas Highway in Map Select. Every press of **Play**
 | Handbrake Drift | `Space` |
 | Shift Down / Up (Manual) | `Q` / `E` |
 | Toggle Auto / Manual | `M` |
-| Free Look | Hold `Right Mouse Button` |
+| Free look | Move the mouse, or disable continuous look in Settings and hold the right mouse button |
+| Zoom | Hold the right mouse button and scroll |
+| Lights / Flash | `B` / Hold `F` |
+| Next track | `N` or look at the radio and left-click |
 | Quick Look Left / Right | `Z` / `C` |
 | Toggle Wipers / Horn | `V` / `H` |
 | Toggle Fullscreen | `F11` or `Alt+Enter` |
