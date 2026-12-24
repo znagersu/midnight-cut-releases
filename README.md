@@ -1,50 +1,69 @@
-# Midnight Cut — Public Releases
+# Midnight Cut
 
-Midnight Cut is a cockpit highway racing game with solo and multiplayer driving.
+A cockpit racing game set on a city highway at night. Cut through traffic in the rain, race rivals and drive with up to seven friends.
 
-## Download
+## [⬇ Download for Windows](https://github.com/znagersu/midnight-cut-releases/releases/latest/download/MidnightCut.exe)
 
-[Download MidnightCut.exe for Windows (v0.1.7)](https://github.com/znagersu/midnight-cut-releases/releases/download/v0.1.7/MidnightCut.exe) · [Latest release notes](https://github.com/znagersu/midnight-cut-releases/releases/latest)
+This link always gives you the newest version. [See what's new](https://github.com/znagersu/midnight-cut-releases/releases/latest).
 
-The standalone executable includes all game files and checks for updates at startup. No installation is required. You need Windows 10 or 11 (64-bit) and a Vulkan-capable GPU.
+- Windows 10 or 11 (64-bit) and a graphics card that supports Vulkan
+- About 370 MB, one file, no installation
+- The game tells you when an update is out
 
-SHA-256 `4aaa5599fb1bfcee5c43dcbeb97449c16078cc0931eefc15250c4916d0b91ecf`
+Windows may warn you about an unknown app the first time. Only download the game from this page.
 
-## Cruise multiplayer
+## First launch
 
-Drive together through shared traffic in Midnight City or on Christmas Highway. Cruise supports up to eight drivers, optional catch-up assistance, a team combo and an individual leaderboard. Solo driving remains available.
+Pick a username and password to create your account. No email is needed. You stay signed in, and after the first sign-in you can also play offline.
 
-### Play with a friend
+**Keep your password safe. Lost passwords cannot be reset.**
 
-1. Both players download and run **MidnightCut.exe** for Windows. Use the same version.
-2. On the same LAN or a shared private VPN, open **Multiplayer** and enter different driver names.
-3. The host chooses a map and selects **Host Game**. The guest enters the host's LAN or VPN IP address without a port, selects **Join Game**, then **Ready**.
-4. The host selects **Start Cruise**. Use **R** to select a friend, **G** to regroup behind them and **L** to toggle the leaderboard.
+## What's in the game
 
-Use a trusted network. The game has no password or built-in relay. Direct internet hosting requires reachable UDP port 7777 and may require port forwarding. Multiplayer was tested with three local instances. Internet play is unverified.
+- **Seven free cars**, each with its own interior
+- **Garage** with paint, body parts, rims, stickers and interior options
+- **Underground Rivals:** six drivers to beat, with rewards to unlock
+- **Daily Run** with online rankings
+- **Daily and weekly contracts**, ranks and driver profiles
+- **Cruise:** online multiplayer for up to eight drivers
 
-## Maps
+## Play with friends
 
-Choose Midnight City or Christmas Highway in Map Select. Every press of **Play** generates a new road. To continue on the same road, choose **Resume** in the pause menu.
+1. Make sure everyone has the same version.
+2. Open **Multiplayer**, choose **Room Code** and select **Host Room**.
+3. Send the 6-character code to your friends. They choose **Room Code**, enter it and select **Join Room**.
+4. Guests select **Ready**, then the host selects **Start Cruise**.
 
-- Midnight City has long sweeping bends, illuminated towers, cable bridges and a waterfront observation wheel.
-- Christmas Highway has steeper climbs, tighter bends, snowy villages, lanterns and gondola crossings. Traffic moves more slowly here.
-- Both maps feature refreshed traffic models, brighter night skies and more widely spaced overhead signs.
+You can also add friends in the game and invite them to your room. On the same network or a VPN, **Direct IP** works too.
+
+In a room you can start sprints and four activities: King of the Highway, Last Driver Standing, Tag and Bounty.
 
 ## Controls
 
-| Action | Keys / Input |
+| Action | Key |
 |---|---|
-| Accelerate / Brake | `W` / `S` or Up / Down Arrow |
-| Steer | `A` / `D` or Left / Right Arrow |
-| Handbrake Drift | `Space` |
-| Shift Down / Up (Manual) | `Q` / `E` |
-| Toggle Auto / Manual | `M` |
-| Free look | Move the mouse, or disable continuous look in Settings and hold the right mouse button |
-| Zoom | Hold the right mouse button and scroll |
-| Lights / Flash | `B` / Hold `F` |
-| Next track | `N` or look at the radio and left-click |
-| Quick Look Left / Right | `Z` / `C` |
-| Toggle Wipers / Horn | `V` / `H` |
-| Toggle Fullscreen | `F11` or `Alt+Enter` |
-| Settings Menu | `Esc` or `Tab` |
+| Accelerate / brake | `W` / `S` or `↑` / `↓` |
+| Steer | `A` / `D` or `←` / `→` |
+| Handbrake | `Space` |
+| Automatic / manual gears | `M` |
+| Shift down / up | `Q` / `E` |
+| Look left / right | `Z` / `C` |
+| Lights / flash | `B` / hold `F` |
+| Wipers / horn | `V` / `H` |
+| Next song | `N` |
+| Fullscreen | `F11` |
+| Pause and settings | `Esc` |
+
+**In Cruise:** `Tab` leaderboard, `R` select a friend, `G` regroup behind them, `P` suggest a sprint, `6`–`9` suggest an activity, `Y` / `J` vote yes / no.
+
+You can change most driving keys in Settings.
+
+## Feedback
+
+Midnight Cut is still in development. Found a bug or have an idea? Use **Feedback** in the main menu.
+
+Problem reports are only sent if you allow them. They contain game information such as the version and what went wrong, never your name or files.
+
+## Music
+
+Songs by 303ben.
